@@ -80,8 +80,8 @@
     .also-working-with-badge {
         padding: 8px 16px;
         font-size: 0.8rem;
-        animation-duration: 12s;
-        animation-delay: calc(var(--i) * -3.5s);
+        animation-duration: 27s;
+        animation-delay: calc(var(--i) * -3s);
     }
 
     @keyframes moveAcrossIndependent {
@@ -111,6 +111,7 @@
     .also-working-with-badge {
         padding: 6px 12px;
         font-size: 0.72rem;
-        animation-delay: calc(var(--i) * -2.2s);
+        animation-duration: 20s;
+        animation-delay: calc(var(--i) * -2.3s);
     }
 }
