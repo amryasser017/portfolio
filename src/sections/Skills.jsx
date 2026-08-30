@@ -3,12 +3,12 @@ const skills = [
   "Python","C++", "JavaScript", "React", "Django", "Django REST Framework",
   "Flask", "MySQL", "PostgreSQL", "SQLite", "MongoDB",
   "JWT Authentication", "Docker", "Git & GitHub", "REST APIs",
-  "HTML", "CSS", "Tailwind CSS", "CI/CD (GitHub Actions)"
+  "HTML", "CSS", "CSS Animations & Transitions", "Tailwind CSS", "CI/CD (GitHub Actions)"
 ];
 
 const alsoWorkingWith = [
   "AWS", "TypeScript", "Next.js", "Vue.js", "FastAPI",
-  "Node.js / Express", "GraphQL", "Redis", "Celery"
+  "Node.js / Express", "GraphQL", "Redis", "Celery", "Firebase"
 ];
 
 function Skills() {
