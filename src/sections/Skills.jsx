@@ -23,11 +23,13 @@ function Skills() {
             <br /><br />
             <h2>Also Working With:</h2>
             <div className="also-working-with-viewport">
-                {alsoWorkingWith.map((skill, index) => (
-                    <p key={skill} className="also-working-with-badge" style={{ '--i': index }}>
-                        {skill}
-                    </p>
-                ))}
+                <div className="also-working-with-track">
+                    {[...alsoWorkingWith, ...alsoWorkingWith].map((skill, index) => (
+                        <p key={index} className="also-working-with-badge">
+                            {skill}
+                        </p>
+                    ))}
+                </div>
             </div>
         </section>
     )
