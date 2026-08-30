@@ -35,13 +35,14 @@
     overflow: hidden;
 }
 
+/* EACH BADGE — pulled out of normal layout, animates independently */
 .also-working-with-badge {
     position: absolute;
     top: 0;
     left: 0;
     white-space: nowrap;
     animation: moveAcrossIndependent 9s linear infinite;
-    animation-delay: calc(var(--i) * 1s);
+    animation-delay: calc(var(--i) * -0.5s);
 }
 
 @keyframes moveAcrossIndependent {
@@ -61,7 +62,7 @@
     }
 }
 
-/* ---------- PHONES — smaller badges ---------- */
+/* ---------- PHONES — smaller badges, retuned timing so they don't overlap ---------- */
 @media (max-width: 767px) {
     .skills-grid {
         gap: 8px;
@@ -71,30 +72,37 @@
         font-size: 0.8rem;
         border-radius: 18px;
     }
+
     .also-working-with-viewport {
         height: 48px;
     }
+
     .also-working-with-badge {
         padding: 8px 16px;
         font-size: 0.8rem;
+        animation-duration: 12s;
+        animation-delay: calc(var(--i) * -1.5s);
     }
+
     @keyframes moveAcrossIndependent {
         0% {
-            left: 0%;
+            transform: translateX(-30%);
+            opacity: 0;
+        }
+        10% {
             opacity: 1;
         }
         90% {
-            left: 75%;
             opacity: 1;
         }
         100% {
-            left: 85%;
+            transform: translateX(130vw);
             opacity: 0;
         }
     }
 }
 
-/* ---------- SMALL PHONES ---------- */
+/* ---------- SMALL PHONES — even more spacing ---------- */
 @media (max-width: 360px) {
     .skills-grid p {
         padding: 6px 12px;
@@ -103,5 +111,6 @@
     .also-working-with-badge {
         padding: 6px 12px;
         font-size: 0.72rem;
+        animation-delay: calc(var(--i) * -1.8s);
     }
 }
