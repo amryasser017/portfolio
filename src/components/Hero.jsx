@@ -16,7 +16,7 @@ export default function Hero({ profile, projects, loading }) {
           <p className="hero-tagline">{profile.tagline}</p>
           <div className="actions">
             <a className="button" href={`mailto:${profile.email}`}>Email me</a>
-            {profile.cvUrl && <a className="button quiet" href={profile.cvUrl}>Download CV</a>}
+            {profile.cvUrl && <a className="button quiet" href={profile.cvUrl} download>Download CV</a>}
             <a className="button quiet" href={profile.github}>GitHub</a>
             <a className="button quiet" href={profile.linkedin}>LinkedIn</a>
           </div>
