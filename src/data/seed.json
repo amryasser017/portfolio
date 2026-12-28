@@ -1,0 +1,222 @@
+{
+  "profile": {
+    "name": "Amr Yasser",
+    "title": "Software Engineer",
+    "tagline": "I build full-stack applications, from database design to responsive interfaces.",
+    "aboutText": "I'm a software engineer working mainly with React, Django REST Framework and Flask. I take projects from the first conversation about requirements through schema, API and interface to a deployed product people use.\n\nI've delivered paid client work on my own, won first place in a university competition with a secure banking system, and I'm in my final year of Computer Science at MSA University.",
+    "highlights": [
+      { "label": "First place, DeepMinds Competition", "text": "Secured Bank System, recognised among university teams for security and system design." },
+      { "label": "Paid client projects", "text": "EVORAZAR, an ERP and file portal, and Dragon Mind, a task manager." },
+      { "label": "Python developer intern, Codveda", "text": "A series of Python projects covering APIs, web scraping and encryption." },
+      { "label": "Open source and mentoring", "text": "A merged open-source pull request, and code reviews for a junior developer learning React and backend." }
+    ],
+    "photoUrl": "",
+    "cvUrl": "",
+    "location": "Giza, Egypt",
+    "email": "amrabofadl1@gmail.com",
+    "github": "https://github.com/amryasser017",
+    "linkedin": "https://www.linkedin.com/in/amr-abofadl-a71801258"
+  },
+  "skills": [
+    { "name": "Python", "category": "Languages" },
+    { "name": "JavaScript (ES6+)", "category": "Languages" },
+    { "name": "TypeScript", "category": "Languages" },
+    { "name": "C++", "category": "Languages" },
+    { "name": "SQL", "category": "Languages" },
+    { "name": "HTML5 & CSS3", "category": "Languages" },
+    { "name": "React", "category": "Frontend" },
+    { "name": "Next.js", "category": "Frontend" },
+    { "name": "Tailwind CSS", "category": "Frontend" },
+    { "name": "Context API", "category": "Frontend" },
+    { "name": "React Hook Form", "category": "Frontend" },
+    { "name": "React Testing Library", "category": "Frontend" },
+    { "name": "Django", "category": "Backend" },
+    { "name": "Django REST Framework", "category": "Backend" },
+    { "name": "Flask", "category": "Backend" },
+    { "name": "Node.js", "category": "Backend" },
+    { "name": "REST API design", "category": "Backend" },
+    { "name": "PostgreSQL", "category": "Databases" },
+    { "name": "MySQL", "category": "Databases" },
+    { "name": "SQLite", "category": "Databases" },
+    { "name": "MongoDB", "category": "Databases" },
+    { "name": "Firestore", "category": "Databases" },
+    { "name": "Redis", "category": "Databases" },
+    { "name": "JWT", "category": "Auth & Security" },
+    { "name": "bcrypt", "category": "Auth & Security" },
+    { "name": "Session-based auth", "category": "Auth & Security" },
+    { "name": "Role-based permissions", "category": "Auth & Security" },
+    { "name": "Docker & Compose", "category": "DevOps & Tools" },
+    { "name": "Git & GitHub", "category": "DevOps & Tools" },
+    { "name": "GitHub Actions", "category": "DevOps & Tools" },
+    { "name": "Vercel", "category": "DevOps & Tools" },
+    { "name": "Railway", "category": "DevOps & Tools" },
+    { "name": "AWS (EC2, S3, RDS, IAM)", "category": "DevOps & Tools", "visible": false },
+    { "name": "FastAPI", "category": "Backend", "visible": false },
+    { "name": "GraphQL", "category": "Backend", "visible": false },
+    { "name": "Celery", "category": "Backend", "visible": false }
+  ],
+  "projects": [
+    {
+      "id": "skillbridge",
+      "title": "SkillBridge",
+      "kind": "University",
+      "summary": "A community platform where people swap skills, publish professional experience and find mentors, built as a service-oriented system.",
+      "details": "Three-person team project. I own the profile, mentorship, messaging and AI services, plus the long-polling chat.\n11 independent NestJS services behind one API gateway, each with its own MongoDB database.\nServices talk over HTTP, TCP and gRPC, with Redis carrying domain events between them.\nThe gateway verifies JWTs, composes responses and pushes live updates to a Next.js frontend.",
+      "tech": ["Next.js", "NestJS", "TypeScript", "MongoDB", "Redis", "gRPC"],
+      "liveUrl": "https://skillbridge-1237-web.vercel.app",
+      "githubUrl": "https://github.com/amryasser017/service-project",
+      "imageUrl": "/shots/skillbridge.webp",
+      "featured": true
+    },
+    {
+      "id": "secured-bank-system",
+      "title": "Secured Bank System",
+      "kind": "Competition",
+      "summary": "First place at the DeepMinds Competition. A banking application with authentication, transaction processing and data protection.",
+      "details": "Secure authentication and authorization workflows built with Django and JWT.\nTransaction processing backed by PostgreSQL.\nPlaced first among university teams, recognised for the security implementation and overall system design.",
+      "tech": ["Python", "Django", "PostgreSQL", "JWT"],
+      "coverText": "1st place",
+      "featured": true
+    },
+    {
+      "id": "madescents",
+      "title": "MADESCENTS",
+      "kind": "E-commerce",
+      "summary": "Online ordering for a perfume brand: a fast storefront for customers and a private dashboard that tracks every order.",
+      "details": "Customers pick scents and sizes, then order by WhatsApp or email in under a minute.\nEvery order is saved to a database, and the server recalculates prices and totals instead of trusting the browser.\nThe owner's dashboard covers order status, payments, sales charts and CSV export.\nWritten in vanilla JavaScript with no framework and no npm dependencies, plus automated API tests.",
+      "tech": ["JavaScript", "Node.js", "Redis", "Vercel Functions"],
+      "liveUrl": "https://madescents-site.vercel.app",
+      "imageUrl": "/shots/madescents.webp",
+      "featured": true
+    },
+    {
+      "id": "evorazar",
+      "title": "EVORAZAR ERP and File Portal",
+      "kind": "Client work",
+      "summary": "A multi-module ERP and a file portal for a paying client, handled alone from requirements to final delivery.",
+      "details": "Upload, download and in-browser preview for many file types, including documents and spreadsheets.\nDark and light themes, and undo and redo for file actions.\nSign-in with two-factor authentication and an activity log.\nWorked directly with the client on requirements and revisions.",
+      "tech": ["React", "Django", "Flask", "MySQL"],
+      "coverText": "Built solo for a paying client",
+      "featured": true
+    },
+    {
+      "id": "tilawah",
+      "title": "Tilawah",
+      "kind": "Personal",
+      "summary": "A Quran companion in Arabic: full recitations, the complete Mushaf, prayer times for any city, azkar and podcasts.",
+      "details": "Browse reciters and listen to complete surahs or short selected clips.\nRead the Mushaf page by page, with an index and a saved bookmark.\nPrayer times by location or city search, and a countdown to Islamic events.\nAn admin panel manages recitations, azkar folders and podcasts without touching code.",
+      "tech": ["React", "Firebase", "React Router", "Vite"],
+      "liveUrl": "https://quran-app-puce-three.vercel.app",
+      "githubUrl": "https://github.com/amryasser017/quran-app",
+      "imageUrl": "/shots/tilawah.webp",
+      "featured": true
+    },
+    {
+      "id": "seera-al-habib",
+      "title": "Al-Habib, the Seerah",
+      "kind": "Personal",
+      "summary": "An Arabic reference to the life of the Prophet Muhammad ﷺ, from his birth to Ta'if, based on Dr. Hesham Esmat's podcast.",
+      "details": "10 episodes, 115 people and 71 events, connected by a timeline and maps.\nInstant search across the whole site, and PDF versions for download.\nFlashcards, quizzes and short family lessons to help the content stick.\nA static site with no build step, dark mode and adjustable text size.",
+      "tech": ["HTML", "CSS", "JavaScript"],
+      "liveUrl": "https://seera-al-habib.vercel.app",
+      "githubUrl": "https://github.com/amryasser017/seera-al-habib",
+      "imageUrl": "/shots/seera.webp",
+      "featured": true
+    },
+    {
+      "id": "forge",
+      "title": "Forge",
+      "kind": "Personal",
+      "summary": "A gym tracker for logging lifts, planning the week and watching personal records and body measurements over time.",
+      "details": "Log sets, build a weekly plan and organise an exercise library into folders.\nProgress charts, personal-record detection and InBody scan history.\nFirestore rules keep each user's data private to their own account.\nDocumented with UML diagrams and a requirements specification.",
+      "tech": ["React", "Firebase", "Recharts", "Vite"],
+      "liveUrl": "https://forge-one-amber.vercel.app",
+      "githubUrl": "https://github.com/amryasser017/forge",
+      "imageUrl": "/shots/forge.webp",
+      "featured": true
+    },
+    {
+      "id": "dragon-mind",
+      "title": "Dragon Mind",
+      "kind": "Client work",
+      "summary": "A multi-user task manager with folders and clear task states, delivered to a client as a web app and an Android app.",
+      "details": "Active, completed and deleted workflows, with cascading deletion so no records are orphaned.\nJWT authentication and a schema designed around users, folders and tasks.\nPackaged with Docker Compose and startup scripts a non-technical client can run.\nThe Android build is wrapped with Capacitor.",
+      "tech": ["Flask", "MySQL", "JWT", "Docker", "Capacitor"],
+      "liveUrl": "https://dragonmind.domeqserver001.space",
+      "githubUrl": "https://github.com/amryasser017/dragon-mind-mobile",
+      "imageUrl": "/shots/dragonmind.webp",
+      "featured": true
+    },
+    {
+      "id": "shop-links",
+      "title": "Shop Links",
+      "kind": "Personal",
+      "summary": "A searchable directory of online stores grouped by category, with an admin panel to manage them.",
+      "details": "Browse 14 categories or search across every store.\nAdmins add, edit and delete categories and stores from the browser.\nServerless API routes with Redis storage.",
+      "tech": ["React", "Vite", "React Router", "Redis"],
+      "liveUrl": "https://shop-links.vercel.app",
+      "githubUrl": "https://github.com/amryasser017/shop-links",
+      "imageUrl": "/shots/shoplinks.webp"
+    },
+    {
+      "id": "secure-voice-messenger",
+      "title": "Secure Voice Messenger",
+      "kind": "University",
+      "summary": "A desktop app that sends encrypted voice and text between laptops, and demonstrates man-in-the-middle attacks in a lab.",
+      "details": "DES-CBC for the message, RSA-OAEP for key exchange, and RSA signatures to detect tampering.\nA lab proxy shows passive, modify, replay, drop and key-substitution attacks.\nCourse project for Computer Security, with automated tests.",
+      "tech": ["Python", "Tkinter", "Sockets", "Cryptography"],
+      "githubUrl": "https://github.com/amryasser017/security-project"
+    },
+    {
+      "id": "e-commerce-store",
+      "title": "E-Commerce Store",
+      "kind": "Personal",
+      "summary": "A full-stack store with cart, checkout and orders, and stock validation that prevents overselling.",
+      "details": "Stock is checked before an order is created.\nOwner-only product management with object-level permissions.\nNested serializers return cart and order data together.",
+      "tech": ["React", "Django REST Framework", "PostgreSQL"]
+    },
+    {
+      "id": "blog-platform",
+      "title": "Blog Platform",
+      "kind": "Personal",
+      "summary": "A blogging platform with user accounts, full post management and a dark responsive interface.",
+      "details": "JWT accounts with complete create, read, update and delete.\nAn Axios interceptor refreshes expired tokens without interrupting the reader.",
+      "tech": ["React", "Django REST Framework", "JWT"]
+    },
+    {
+      "id": "toka-foundation",
+      "title": "Toka Foundation Charity System",
+      "kind": "Non-profit",
+      "summary": "A management platform for Toka Foundation covering donation tracking and daily operations.",
+      "details": "",
+      "tech": ["React", "Flask", "MySQL"]
+    },
+    {
+      "id": "todo-rest-api",
+      "title": "Multi-User Todo REST API",
+      "kind": "Personal",
+      "summary": "A REST API with JWT authentication, role-based access, hashed passwords and a Docker setup.",
+      "details": "",
+      "tech": ["Python", "Flask", "MySQL", "Docker"]
+    },
+    {
+      "id": "sixteen-souls",
+      "title": "16 Souls",
+      "kind": "Personal",
+      "summary": "A chess prototype where every piece has a personality and may obey, hesitate or refuse your order.",
+      "details": "A deterministic engine decides whether a piece obeys. A language model only writes the dialogue.\nPlay against Stockfish in Arabic or English.",
+      "tech": ["TypeScript", "React", "Fastify", "Claude API"],
+      "visible": false
+    },
+    {
+      "id": "trio-fit",
+      "title": "TRIO FIT",
+      "kind": "Personal",
+      "summary": "A private fitness app for a small group, with workout logging, a food diary, challenges and leaderboards.",
+      "details": "",
+      "tech": ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"],
+      "liveUrl": "https://trio-fit1.vercel.app",
+      "visible": false
+    }
+  ]
+}
