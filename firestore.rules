@@ -1,0 +1,43 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // The only account that may change anything. Replace the text below with
+    // your UID: Firebase Console > Authentication > Users > "User UID".
+    function isOwner() {
+      return request.auth != null && request.auth.uid == 'PASTE_YOUR_UID_HERE';
+    }
+
+    function isHttpsOrEmpty(url) {
+      return url == '' || url.matches('https://.*');
+    }
+
+    // Hero, about and contact text. Public to read.
+    match /profile/main {
+      allow read: if true;
+      allow write: if isOwner();
+    }
+
+    // Visitors only get visible items, even if they query the database directly.
+    match /skills/{id} {
+      allow read: if isOwner() || resource.data.visible == true;
+      allow create, update: if isOwner()
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0;
+      allow delete: if isOwner();
+    }
+
+    match /projects/{id} {
+      allow read: if isOwner() || resource.data.visible == true;
+      allow create, update: if isOwner()
+        && request.resource.data.title is string
+        && request.resource.data.title.size() > 0
+        && isHttpsOrEmpty(request.resource.data.liveUrl)
+        && isHttpsOrEmpty(request.resource.data.githubUrl);
+      allow delete: if isOwner();
+    }
+
+    // Anything not matched above is denied by default.
+  }
+}
