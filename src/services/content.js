@@ -22,11 +22,13 @@ async function getVisible(name) {
 async function getProfile() {
   const { db, fs } = await getDb()
   const snapshot = await fs.getDoc(fs.doc(db, 'profile', 'main'))
-  return snapshot.exists() ? { ...seedProfile, ...snapshot.data() } : seedProfile
+  return snapshot.exists() ? { ...seedProfile, ...snapshot.data() } : null
 }
 
 export async function getPublicContent() {
   if (!isFirebaseConfigured) return savedContent
   const [profile, skills, projects] = await Promise.all([getProfile(), getVisible('skills'), getVisible('projects')])
-  return { profile, skills, projects }
+  // Connected but nothing imported yet: keep showing the saved copy.
+  if (!profile && skills.length === 0 && projects.length === 0) return savedContent
+  return { profile: profile ?? seedProfile, skills, projects }
 }
