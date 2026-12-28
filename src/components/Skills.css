@@ -1,0 +1,9 @@
+.skills { padding-top: 0; }
+.skill-groups { margin: 0; }
+.skill-groups div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 1.5rem; padding-block: 1rem; border-top: 1px solid var(--line); }
+.skill-groups dt { flex: 0 0 100%; color: var(--lilac); font-weight: 600; }
+.skill-groups dd { margin: 0; font-family: var(--display); font-weight: 600; font-size: clamp(1.125rem, 2.4vw, 1.4375rem); }
+@media (min-width: 760px) {
+  .skill-groups div { padding-left: 13rem; position: relative; }
+  .skill-groups dt { position: absolute; left: 0; top: 1.3rem; }
+}

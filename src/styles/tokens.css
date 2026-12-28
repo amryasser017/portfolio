@@ -1,0 +1,29 @@
+:root {
+  /* Colour: navy base, deep blue for contact, dark purple for projects */
+  --navy: #0a1130;
+  --surface: #141d47;
+  --blue: #2440b8;
+  --blue-deep: #1b2f8a;
+  --plum: #1b1140;
+  --plum-raised: #281a5a;
+  --purple: #5b3cc4;
+  --lilac: #b9a8ff;
+
+  --text: #f1f3ff;
+  --soft: #d5d3ee;
+  --muted: #a9b2da;
+  --plum-muted: #b0a6d8;
+  --line: #1f2a5c;
+  --line-strong: #33407c;
+  --plum-line: #3a2a72;
+  --danger: #ff9d9d;
+
+  /* Type */
+  --display: 'Bricolage Grotesque Variable', 'Segoe UI', sans-serif;
+  --body: 'Hanken Grotesk Variable', 'Segoe UI', Tahoma, sans-serif;
+
+  /* Space and shape */
+  --s3: 1rem;
+  --radius: 14px;
+  --page: 1180px;
+}

@@ -1,20 +1,26 @@
-import About from './sections/About'
-import Contact from './sections/Contact'
-import Skills from './sections/Skills'
-import Projects from './sections/Projects'
-import Navbar from './components/Navbar'
-import './index.css'
-function App() {
-    return (
-      <>
-          <Navbar/>
-          <About/>
-          <Projects/>
-          <Skills/>
-          <Contact/>
-      </>
-    )
-      
-}
+import { lazy, Suspense } from 'react'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import Home from './pages/Home'
+import NotFound from './pages/NotFound'
 
-export default App
+// Loaded only when someone opens /admin, so visitors don't pay for it.
+const Admin = lazy(() => import('./pages/Admin'))
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route
+          path="/admin"
+          element={
+            <Suspense fallback={<p className="page-message">Loading…</p>}>
+              <Admin />
+            </Suspense>
+          }
+        />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </BrowserRouter>
+  )
+}

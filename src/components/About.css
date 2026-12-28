@@ -1,0 +1,12 @@
+.about-grid { display: grid; gap: clamp(2rem, 6vw, 5rem); }
+.about-text { display: grid; gap: 1.1rem; max-width: 60ch; font-size: clamp(1.0625rem, 1.8vw, 1.1875rem); }
+.about-photo { width: 160px; height: 160px; margin-bottom: 1.5rem; border-radius: var(--radius); object-fit: cover; }
+.highlights { display: grid; align-content: start; margin: 0; }
+.highlights div { padding-block: 1.1rem; border-top: 1px solid var(--line-strong); }
+.highlights div:first-child { border-top: 0; padding-top: 0; }
+.highlights dt { font-family: var(--display); font-weight: 700; font-size: 1.1875rem; }
+.highlights dd { margin: 0.2rem 0 0; color: var(--muted); }
+@media (min-width: 860px) {
+  .about-grid { grid-template-columns: 6fr 5fr; }
+  .highlights { padding-top: 0.6rem; }
+}

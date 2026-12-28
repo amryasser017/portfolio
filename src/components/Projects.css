@@ -1,0 +1,35 @@
+.card-grid { display: grid; gap: clamp(1.25rem, 3vw, 2rem); margin: 0; padding: 0; list-style: none; }
+.card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border-radius: var(--radius); background: var(--plum-raised); }
+.card-loading { min-height: 380px; }
+.card-cover { aspect-ratio: 16 / 9; overflow: hidden; background: var(--blue-deep); }
+.card-cover img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.35s ease-out; }
+.card-cover-text { display: flex; align-items: flex-end; padding: 0 1.5rem 1rem; }
+.card-cover-text span { font-family: var(--display); font-weight: 800; font-size: clamp(2.25rem, 7vw, 3.75rem); line-height: 0.92; letter-spacing: -0.04em; color: #8fa8ff; }
+.card-body { display: flex; flex-direction: column; flex: 1; padding: clamp(1.25rem, 3vw, 1.75rem); }
+.card-kind { color: var(--lilac); font-size: 0.9375rem; font-weight: 600; }
+.card h3 { margin-top: 0.25rem; font-size: 1.625rem; }
+.card-summary { margin: 0.6rem 0 1.1rem; color: var(--soft); }
+.tags { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0 0 1.5rem; padding: 0; list-style: none; font-size: 0.875rem; color: var(--plum-muted); }
+.project-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: auto; }
+
+@media (min-width: 760px) {
+  .card-grid { grid-template-columns: 1fr 1fr; }
+  /* The first card leads, and a leftover last card fills its row. */
+  .card:first-child, .card:last-child:nth-child(even) { grid-column: 1 / -1; flex-direction: row; }
+  .card:first-child > .card-cover, .card:last-child:nth-child(even) > .card-cover { flex: 0 0 56%; aspect-ratio: 16 / 10; }
+  .card:first-child > .card-body, .card:last-child:nth-child(even) > .card-body { justify-content: center; }
+  .card:first-child .project-links, .card:last-child:nth-child(even) .project-links { margin-top: 0; }
+}
+@media (prefers-reduced-motion: no-preference) { .card:hover .card-cover img { transform: scale(1.025); } }
+
+.more-heading { margin: clamp(3rem, 7vw, 5rem) 0 0.5rem; font-size: 1.625rem; }
+.more-list { margin: 0; padding: 0; list-style: none; }
+.more-list li { display: grid; gap: 1rem; padding-block: 1.5rem; border-top: 1px solid var(--plum-line); }
+.more-list li:first-child { border-top: 0; }
+.more-list h4 { font-size: 1.1875rem; }
+.more-list p { max-width: 62ch; margin-top: 0.25rem; color: var(--soft); }
+.more-list .tech { font-size: 0.875rem; color: var(--plum-muted); }
+@media (min-width: 760px) {
+  .more-list li { grid-template-columns: 1fr auto; align-items: center; }
+  .more-list .project-links { margin-top: 0; justify-content: flex-end; }
+}
