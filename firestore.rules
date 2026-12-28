@@ -3,10 +3,10 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // The only account that may change anything. Replace the text below with
-    // your UID: Firebase Console > Authentication > Users > "User UID".
+    // The only account that may change anything. The UID comes from
+    // Firebase Console > Authentication > Users > "User UID".
     function isOwner() {
-      return request.auth != null && request.auth.uid == 'PASTE_YOUR_UID_HERE';
+      return request.auth != null && request.auth.uid == '0ecx8y5otbWCvorOh0fGHdUqaiQ2';
     }
 
     function isHttpsOrEmpty(url) {
