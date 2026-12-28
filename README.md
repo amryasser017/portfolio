@@ -1,16 +1,21 @@
-# React + Vite
+# Amr Yasser: portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+One-page portfolio with a private admin panel. React, Vite and Firebase, hosted on Vercel.
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Without Firebase settings the site shows `src/data/seed.json` and `/admin` is off. To connect it, follow [SETUP.md](SETUP.md).
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+| Folder | Responsibility |
+|---|---|
+| `src/pages` | Home, Admin, NotFound |
+| `src/components` | Public sections. They receive data as props and never fetch. |
+| `src/admin` | Admin panels and forms |
+| `src/services` | The only code that reads or writes Firebase |
+| `src/hooks` | Connects services to pages (`useContent`, `useUser`) |
+| `src/lib` | Firebase start-up, validation, formatting |
+| `src/data` | Seed content, also the fallback if the database is unreachable |
+| `firestore.rules` | Who may read and write. This is the real security. |
